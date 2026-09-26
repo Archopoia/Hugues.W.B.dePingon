@@ -166,6 +166,18 @@
     text-align: center;
 }
 
+.character-rank {
+    margin: 0 0 0.28rem;
+    color: var(--gold-glow);
+    font-family: "Cinzel", Georgia, serif;
+    font-size: clamp(0.62rem, 1vw, 0.74rem);
+    font-weight: 600;
+    letter-spacing: 0.34em;
+    line-height: 1.1;
+    text-transform: uppercase;
+    text-indent: 0.34em;
+}
+
 .character-initials {
     margin: 0;
     color: var(--text-cream);
@@ -1582,7 +1594,7 @@
     white-space: nowrap;
 }
 
-.role-stat .role-olg-link {
+.role-stat .role-link {
     color: var(--gold, #c9a24e);
     text-decoration: none;
     border-bottom: 1px solid rgba(201, 162, 78, 0.45);
@@ -1591,9 +1603,11 @@
     transition: color var(--ease-hover, 0.35s ease), border-color var(--ease-hover, 0.35s ease);
 }
 
-.role-stat .role-olg-link:hover {
+.role-stat .role-link:hover,
+.role-stat .role-link:focus-visible {
     color: var(--gold-glow);
     border-bottom-color: var(--gold-glow);
+    outline: none;
 }
 
 .stat-value {

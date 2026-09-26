@@ -8,9 +8,12 @@ const translations = {
 
         // Header
         "subtitle": "Toward art, aesthetics, architecture & anthropology",
+        "header-designer": "Designer",
         "age": "Age",
         "current-role": "Role",
         "lead-game-designer": "Lead Game Designer at OLG",
+        "role-creative-director": "Creative Director",
+        "role-lead": "Lead Game Designer",
         "role-architecture": "Study of traditional art and architecture",
         "role-olg": "Lead Game Designer at OLG",
         "location": "Location",
@@ -767,9 +770,12 @@ const translations = {
 
         // Header
         "subtitle": "Vers l'art, l'aesthétique, l'architecture et l'anthropologie",
+        "header-designer": "Designer",
         "age": "Âge",
         "current-role": "Rôle",
         "lead-game-designer": "Lead Game Designer chez OLG",
+        "role-creative-director": "Directeur Créatif",
+        "role-lead": "Lead Game Designer",
         "role-architecture": "Étude de l'art et de l'architecture traditionnels",
         "role-olg": "Lead Game Designer chez OLG",
         "location": "Localisation",
