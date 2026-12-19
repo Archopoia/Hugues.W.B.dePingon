@@ -157,6 +157,13 @@
     flex-wrap: wrap;
 }
 
+/* On a narrow card the year stamp sits over the last link row. Leave it a clear corner. */
+@media (max-width: 700px) {
+    .project-card:has(.project-year-stamp) .project-links {
+        margin-bottom: 2.8rem;
+    }
+}
+
 .project-link {
     color: var(--text-cream);
     text-decoration: none;

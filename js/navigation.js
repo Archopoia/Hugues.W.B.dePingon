@@ -42,8 +42,8 @@ export async function loadSection(sectionName) {
                 loadedSection.dataset.loaded = 'true';
 
                 // Reapply translations if i18n is available
-                if (typeof applyLanguage === 'function' && typeof currentLang !== 'undefined') {
-                    applyLanguage(currentLang);
+                if (typeof applyLanguage === 'function' && window.currentLang) {
+                    applyLanguage(window.currentLang);
                 }
 
                 // Reinitialize any section-specific features with a delay
