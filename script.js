@@ -55,11 +55,11 @@ window.scrollTo(0, 0);
 })();
 
 // Import all modules - Initialize when DOM is ready
-import './js/init.js';
+import './js/init.js?v=20261219-1';
 // Archived: GitHub contributions heatmap (see archive/github-contributions.js)
 
 // Export modal functions globally (called from HTML onclick handlers)
-import { openFullVideo, openFullPDF, openImageGallery, openFullImage, closeModal, toggleExpCard } from './js/modals.js?v=20260915-1';
+import { openFullVideo, openFullPDF, openImageGallery, openFullImage, closeModal, toggleExpCard } from './js/modals.js?v=20261219-1';
 
 window.openFullVideo = openFullVideo;
 window.openFullPDF = openFullPDF;

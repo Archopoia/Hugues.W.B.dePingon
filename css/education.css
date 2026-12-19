@@ -427,6 +427,17 @@ html[lang="fr"] .stat-label.countries-hover::before {
     color: var(--border-brown);
 }
 
+.edu-card-content .desc a {
+    color: var(--red-theme);
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+}
+
+.edu-card-content .desc a:hover {
+    color: var(--border-brown);
+}
+
 /* Achievement Highlights */
 .achievement-highlight {
     background: rgba(156, 120, 50, 0.72);
@@ -740,23 +751,27 @@ html[lang="fr"] .stat-label.countries-hover::before {
 }
 
 /* DiVA-linked thesis: full-card hit target except Read button */
-.academic-card--diva {
+.academic-card--diva,
+.academic-card--chapter {
     position: relative;
 }
 
-.academic-card--diva .academic-card-cover-link {
+.academic-card--diva .academic-card-cover-link,
+.academic-card--chapter .academic-card-cover-link {
     position: absolute;
     inset: 0;
     z-index: 1;
     border-radius: inherit;
 }
 
-.academic-card--diva .project-link.compact {
+.academic-card--diva .project-link.compact,
+.academic-card--chapter .project-link.compact {
     position: relative;
     z-index: 2;
 }
 
-.academic-card--diva .publication-cta {
+.academic-card--diva .publication-cta,
+.academic-card--chapter .publication-cta {
     margin: 0 0 0.15rem;
     font-size: 0.82rem;
     font-weight: 600;

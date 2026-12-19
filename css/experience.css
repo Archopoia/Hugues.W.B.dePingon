@@ -209,6 +209,17 @@
     border-top: 2px solid var(--border-tan);
 }
 
+.exp-body .desc a {
+    color: var(--red-theme);
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+}
+
+.exp-body .desc a:hover {
+    color: var(--border-brown);
+}
+
 .exp-pitch-link:hover .exp-pitch-cta {
     background: var(--border-brown);
 }

@@ -2,7 +2,7 @@
 // Location: /home/hullivan/Hugues.W.B.dePingon/js/init.js
 
 import { typeWriter, getElementFromTarget } from './utils.js';
-import { loadSection, switchTab, preloadAllSections } from './navigation.js';
+import { loadSection, switchTab, preloadAllSections } from './navigation.js?v=20261219-1';
 import { initializeFlipSounds, createParticles, createRipple } from './animations.js';
 import { initializeEasterEggs, trackKonamiCode } from './easter-eggs.js';
 import { initializeModalListeners } from './modals.js';

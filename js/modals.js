@@ -101,7 +101,7 @@ export function openFullPDF(pdfType) {
             src: 'Portfolio/Academia (Foresight, Ethics & Serious Games)/PhD Research Proposals/2022 - H.W.B. de Pingon - Economie Ecologique Evolutive - Projet de recherche - FR.pdf'
         },
         'unesco': {
-            title: 'UNESCO - Moral Conflicts in Future-Oriented Activities',
+            title: '2023 working text: The Intrinsic Moral Conflicts, Hindrances and Benefits to Creativity in Future-Oriented Activities',
             src: 'Portfolio/Academia (Foresight, Ethics & Serious Games)/2023 - UNESCO - The Intrinsic Moral Conflicts, Hindrances & Benefits to Creativity in Future-Oriented Activities (FOA) - HWB de Pingon.pdf'
         },
         'ateliers': {
@@ -162,7 +162,7 @@ export function openImageGallery(galleryType) {
             images: [
                 {
                     src: 'Assets/Architecture/IdealSpaces - Loss of Cultural Heritage.jpg',
-                    caption: 'Ideal City - freehand ink, A3. Presented at Ideal Spaces, Loss of Cultural Heritage (6 Sep 2026)'
+                    caption: 'Ideal City - freehand ink, A3. Talk at Ideal Spaces Working Group, Loss of Cultural Heritage (6 Sep 2026)'
                 }
             ]
         },
