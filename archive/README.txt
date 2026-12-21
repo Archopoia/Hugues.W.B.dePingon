@@ -7,5 +7,5 @@ Archived site features (kept for possible restore).
 
 - portfolio/
   Old path for the research dossier. Canonical URL is now /dossier/
-  (https://archopoia.github.io/Hugues.W.B.dePingon/dossier/).
+  (https://hugues-de-pingon.com/dossier/).
   archive/portfolio/ redirects there. noindex.

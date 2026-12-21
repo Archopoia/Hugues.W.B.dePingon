@@ -4,17 +4,17 @@
 
   <!-- Main Portfolio Page -->
   <url>
-    <loc>https://archopoia.github.io/Hugues.W.B.dePingon/</loc>
+    <loc>https://hugues-de-pingon.com/</loc>
     <lastmod>2026-08-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>https://archopoia.github.io/Hugues.W.B.dePingon/Assets/Hugues/Heroic Filter copyblur.jpg</image:loc>
+      <image:loc>https://hugues-de-pingon.com/Assets/Hugues/Heroic Filter copyblur.jpg</image:loc>
       <image:title>Hugues de Pingon Portrait</image:title>
       <image:caption>Hugues William Brenthone de Pingon - Toward art, aesthetics, architecture & anthropology</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://archopoia.github.io/Hugues.W.B.dePingon/Assets/Hugues/Hugues.W.B.dePingon - speakingatmicrophone.jpg</image:loc>
+      <image:loc>https://hugues-de-pingon.com/Assets/Hugues/Hugues.W.B.dePingon - speakingatmicrophone.jpg</image:loc>
       <image:title>Hugues de Pingon speaking at Brain Bar 2025</image:title>
       <image:caption>Asking Ben Lamm about the creation of new species at Brain Bar 2025</image:caption>
     </image:image>
@@ -22,7 +22,7 @@
 
   <!-- Portfolio - Academia Section -->
   <url>
-    <loc>https://archopoia.github.io/Hugues.W.B.dePingon/#portfolio</loc>
+    <loc>https://hugues-de-pingon.com/#portfolio</loc>
     <lastmod>2026-08-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -30,7 +30,7 @@
 
   <!-- BIOCRACY Thesis -->
   <url>
-    <loc>https://archopoia.github.io/Hugues.W.B.dePingon/Portfolio/Academia%20(Foresight,%20Ethics%20%26%20Serious%20Games)/2025%20-%20BIOCRACY%20-%20A%20Nietzschean%20Alignment;%20From%20Artificial%20Intelligence%20to%20Accelerated%20Independence%20-%20H.W.B.dePingon.pdf</loc>
+    <loc>https://hugues-de-pingon.com/Portfolio/Academia%20(Foresight,%20Ethics%20%26%20Serious%20Games)/2025%20-%20BIOCRACY%20-%20A%20Nietzschean%20Alignment;%20From%20Artificial%20Intelligence%20to%20Accelerated%20Independence%20-%20H.W.B.dePingon.pdf</loc>
     <lastmod>2026-08-03</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
