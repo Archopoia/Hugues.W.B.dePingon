@@ -234,46 +234,93 @@
         grid-template-columns: repeat(2, 1fr);
     }
 
+    /* Phone / tablet nav: keep desktop left | About | right symmetry,
+       stacked as three centered bands (no display:contents wrap mess). */
     .sheet-tabs {
         padding: 0;
-        overflow-x: auto;
+        overflow-x: visible;
         -webkit-overflow-scrolling: touch;
     }
 
     .sheet-tabs-plan {
-        display: flex !important;
-        flex-wrap: wrap !important;
-        grid-template-columns: unset !important;
-        justify-content: center !important;
+        display: grid !important;
+        grid-template-columns: 1fr !important;
+        grid-template-rows: auto auto auto !important;
+        justify-items: center !important;
         align-items: center !important;
-        gap: 0.35rem 0.55rem !important;
-        padding: 0.6rem 0.75rem !important;
+        gap: 0.2rem 0 !important;
+        padding: 0.55rem 0.65rem 0.65rem !important;
         min-height: 0 !important;
         max-width: none !important;
+        width: 100% !important;
+        box-sizing: border-box !important;
     }
 
     .sheet-tabs-side {
-        display: contents !important;
+        display: flex !important;
+        flex-wrap: nowrap !important;
+        justify-content: center !important;
+        align-items: stretch !important;
+        gap: 0.25rem 1.1rem !important;
+        width: auto !important;
+        max-width: 100% !important;
+        min-width: 0 !important;
     }
 
-    .tab-button {
-        flex: 0 0 auto !important;
-        min-width: 0;
-        padding: 0.45rem 0.7rem !important;
+    .sheet-tabs-left {
+        justify-self: center !important;
+        justify-content: center !important;
+        order: 1 !important;
     }
 
     .tab-button-about {
-        order: 0 !important;
-        justify-self: auto !important;
+        order: 2 !important;
+        justify-self: center !important;
+        align-self: center !important;
+        width: auto !important;
+        min-height: 0 !important;
+        padding: 0.35rem 0.75rem !important;
+        /* Match peer column rhythm without a leading icon */
+        flex-direction: column !important;
+        justify-content: center !important;
+        gap: 0 !important;
+    }
+
+    .sheet-tabs-right {
+        justify-self: center !important;
+        justify-content: center !important;
+        order: 3 !important;
+    }
+
+    .tab-button {
+        flex: 0 1 auto !important;
+        min-width: 0;
+        min-height: 2.75rem;
+        padding: 0.4rem 0.55rem !important;
+        justify-content: center !important;
+        align-items: center !important;
+        gap: 0.3rem !important;
     }
 
     .tab-button span {
         font-size: 0.68rem;
         letter-spacing: 0.1em;
+        text-align: center;
+        line-height: 1.15;
     }
 
     .tab-button i {
         font-size: 0.85rem;
+        width: 1em;
+        height: 1em;
+        display: inline-flex !important;
+        align-items: center;
+        justify-content: center;
+        line-height: 1;
+    }
+
+    .tab-button-about .tab-about-label {
+        justify-content: center !important;
     }
 
     /* Portfolio Responsive */
@@ -491,12 +538,36 @@
         padding: 0.35rem 0.5rem;
     }
 
+    .sheet-tabs-plan {
+        padding: 0.5rem 0.45rem 0.55rem !important;
+        gap: 0.15rem 0 !important;
+    }
+
+    .sheet-tabs-side {
+        gap: 0.25rem 0.55rem !important;
+    }
+
     .tab-button {
-        padding: 0.4rem 0.55rem !important;
+        padding: 0.35rem 0.4rem !important;
+        min-height: 2.55rem;
     }
 
     .tab-button span {
-        font-size: 0.62rem;
+        font-size: 0.58rem;
+        letter-spacing: 0.06em;
+    }
+
+    .tab-button i {
+        font-size: 0.8rem;
+    }
+
+    .tab-button-about {
+        padding: 0.3rem 0.5rem !important;
+    }
+
+    .tab-button-about .tab-about-label {
+        font-size: 0.62rem !important;
+        letter-spacing: 0.14em !important;
     }
 
     .content-header h2 {

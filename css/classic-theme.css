@@ -74,6 +74,51 @@
   --vignette-darker: rgba(61, 0, 0, 0.12);
 }
 
+/* Font Awesome glyphs must keep their own face/weight.
+   Classic theme forces Cinzel/Cormorant with !important on parents;
+   FA 6 dropped !important on .fas/.fab, so some browsers paint PUA
+   tofu (missing-glyph boxes) instead of icons. Lock the icon faces. */
+.fa,
+.fas,
+.far,
+.fal,
+.fat,
+.fad,
+.fab,
+.fa-solid,
+.fa-regular,
+.fa-light,
+.fa-thin,
+.fa-duotone,
+.fa-brands {
+  font-family: var(--fa-style-family-classic, "Font Awesome 6 Free") !important;
+  font-weight: var(--fa-style, 900) !important;
+  font-style: normal !important;
+  font-variant: normal !important;
+  line-height: 1 !important;
+  text-rendering: auto !important;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-font-smoothing: antialiased;
+}
+
+.fab,
+.fa-brands {
+  font-family: "Font Awesome 6 Brands" !important;
+  font-weight: 400 !important;
+}
+
+.far,
+.fa-regular {
+  font-family: "Font Awesome 6 Free" !important;
+  font-weight: 400 !important;
+}
+
+.fas,
+.fa-solid {
+  font-family: "Font Awesome 6 Free" !important;
+  font-weight: 900 !important;
+}
+
 /* Force classical body materials (beats stale cascade) */
 body {
   font-family: "EB Garamond", Georgia, serif !important;
