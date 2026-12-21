@@ -79,6 +79,10 @@
         justify-self: center !important;
         text-align: center !important;
         margin-inline: auto !important;
+        /* Match letter-spacing so trailing tracking does not look left-shifted */
+        text-indent: 0.04em;
+        padding-inline: 0.04em;
+        box-sizing: border-box;
     }
 
     .character-title {
