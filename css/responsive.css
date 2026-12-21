@@ -95,7 +95,7 @@
         flex-direction: row !important;
         justify-content: center !important;
         align-items: center !important;
-        gap: 0.45rem 0.35rem !important;
+        gap: 0.45rem 0.55rem !important;
         width: 100%;
     }
 
@@ -105,20 +105,10 @@
         width: 100%;
     }
 
+    /* Flatten both social groups so all four icons share one evenly spaced row */
     .character-header .header-social-left,
     .character-header .header-social-right {
-        order: 2;
-        flex: 0 0 auto;
-        justify-self: auto !important;
-        justify-content: center !important;
-        display: flex !important;
-        flex-wrap: nowrap !important;
-    }
-
-    .character-header .header-social-platforms {
-        flex-wrap: nowrap !important;
-        justify-content: center;
-        gap: 0.35rem 0.55rem;
+        display: contents !important;
     }
 
     .character-header .header-social-platforms .platform-name {
@@ -126,6 +116,8 @@
     }
 
     .character-header .header-social-platforms .social-platform-card {
+        order: 2;
+        flex: 0 0 auto;
         padding: 0.35rem 0.45rem;
     }
 
